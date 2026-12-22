@@ -1,0 +1,1 @@
+{"client_id":"https://0811344592.github.io/Muse-client/client.json","client_name":"Muse for Morennk3ji","redirect_uris":["https://agent.meta.ai/api/hatch/oauth/callback"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"account:read"}
